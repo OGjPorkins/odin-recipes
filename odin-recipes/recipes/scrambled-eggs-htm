@@ -1,0 +1,28 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scrambled Eggs</title>
+</head>
+<body>
+    <h1>Scrambled Eggs</h1>
+<img src="./recipe-images/scrambled-eggs.jpg" alt="Delicious, fresh, high protein scrambled eggs">
+<p>These scrambled eggs are high in protein, delicious, fluffy, and a family favorite! 
+    Add all the listed ingredients into a bowl. Get out your emersion blender and blend. 
+    Add mixture to a pre-heated, well lubricated skillet on medium heat and cook to desired doneness.</p>
+<ul>
+    <li>3 large eggs</li>
+    <li>100 grams cottage cheese</li>
+    <li>2T Milk</li>
+    <li>Preferred Seasonings</li>
+</ul>
+<ol>
+    <li>Add all ingredients to a large bowl</li>
+    <li>Completely blend all ingredients</li>
+    <li>Add to skillet and cook to taste!</li>
+</ol>
+    <a href="../index.htm">Home</a>
+    
+</body>
+</html>
